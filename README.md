@@ -36,6 +36,4 @@ English and French translation files are included in `locale/`. The English stri
 
 ## Licensing and attribution
 
-See `LICENSE.txt` for code and media licenses and attributions. The egg model is from [TNT42.dev's Oeuf-3D repository](https://github.com/TNT25190/Oeuf-3D) and is distributed under the MIT license stated there. The egg texture is a separate asset; verify its author and license before publishing this mod to ContentDB.
-
-For ContentDB, use the most restrictive applicable media license (CC BY-SA 3.0 for the armor textures) and MIT for the code. Confirm the egg texture's license and set the ContentDB metadata fields accordingly before submitting.
+See `LICENSE.txt` for code and media licenses and attributions. The egg model and its texture are from [TNT42.dev's Oeuf-3D repository](https://github.com/TNT25190/Oeuf-3D) and are distributed under the MIT license stated there.
