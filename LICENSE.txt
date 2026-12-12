@@ -45,4 +45,7 @@ Armour textures (derived from 3d_armor)
     Recoloured/adapted by Jujublob; the derivative textures remain CC BY-SA 3.0.
 
 Other textures
-    Copyright (c) 2026 Jujublob. CC BY-SA 4.0.
+    Copyright (c) 2026 Jujublob. CC BY-SA 3.0.
+    https://creativecommons.org/licenses/by-sa/3.0/
+    Licensed at the same version as the armour texture derivatives so that a
+    single media license (CC BY-SA 3.0) applies to all media in this mod.
