@@ -95,7 +95,7 @@ full breakdown and attributions).
 
 Credits:
 - Dragon model and textures: ElCeejo ([Draconis](https://github.com/ElCeejo/draconis), MIT), adapted by Jujublob
-- Dragon egg 3D model: TNT42.dev ([Oeuf-3D](https://github.com/TNT25190/Oeuf-3D), MIT)
+- Dragon egg 3D model and texture: TNT42.dev ([Oeuf-3D](https://github.com/TNT25190/Oeuf-3D), MIT)
 - Armour textures: davidthecreator ([3d_armor](https://github.com/stujones11/minetest-3d_armor), CC BY-SA 3.0), recoloured by Jujublob
 - Everything else: Jujublob (CC BY-SA 3.0)
 ```

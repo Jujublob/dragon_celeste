@@ -35,9 +35,10 @@ Dragon egg 3D model (models/dragon_egg.obj)
     The OBJ file in this mod is identical to the upstream oeuf.obj.
 
 Dragon egg texture (textures/oeuf_du_dragon_celeste.png)
-    The author and license have not been independently verified from the public
-    source repository. Confirm and document these before redistributing this
-    mod through ContentDB; do not infer the texture's license from the model's.
+    Created by TNT42.dev; source: https://github.com/TNT25190/Oeuf-3D
+    MIT License, as published in that repository's LICENSE file.
+    Published upstream as oeuf_du_dragon_celeste_1.png (commit 1ccf88c),
+    alongside the OBJ model it was made for.
 
 Armour textures (derived from 3d_armor)
     Texture author: davidthecreator. CC BY-SA 3.0.
